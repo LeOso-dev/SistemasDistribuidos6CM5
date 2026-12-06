@@ -1,1 +1,1 @@
-# SistemasDistribuidos6CM5
+# Sistemas Distribuidos 6CM5
